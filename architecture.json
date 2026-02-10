@@ -1,0 +1,77 @@
+{
+  "book_id": "renaissance-italian-epic-narrative-spiritual-seeking",
+  "title": "The Angel in the Marble",
+  "tagline": "A sculptor seeks divine form in flawed stone, embarking on a perilous journey across a fractured Italy to discover that the truest masterpiece is the soul's own unmaking.",
+  "target_words": 62725,
+  "actual_words": 62725,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Artistic Integrity vs. Worldly Corruption",
+    "The Divine in the Flawed and Earthly",
+    "The Geography of the Inner Self",
+    "Silence, Sound, and the Unspoken Truth"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Violation of Silence",
+      "words": 5227
+    },
+    {
+      "ch": 2,
+      "title": "A Scar Across Italy",
+      "words": 5227
+    },
+    {
+      "ch": 3,
+      "title": "The Wolf-Spine Mountains",
+      "words": 5227
+    },
+    {
+      "ch": 4,
+      "title": "A Lung of Dust",
+      "words": 5227
+    },
+    {
+      "ch": 5,
+      "title": "The Fracture Within",
+      "words": 5227
+    },
+    {
+      "ch": 6,
+      "title": "A Gelid Suspension",
+      "words": 5227
+    },
+    {
+      "ch": 7,
+      "title": "The Key and the Lock",
+      "words": 5227
+    },
+    {
+      "ch": 8,
+      "title": "The Held Breath",
+      "words": 5227
+    },
+    {
+      "ch": 9,
+      "title": "An Anatomy of Longing",
+      "words": 5227
+    },
+    {
+      "ch": 10,
+      "title": "The Unbound Structure",
+      "words": 5227
+    },
+    {
+      "ch": 11,
+      "title": "A Bowl of Echoes",
+      "words": 5227
+    },
+    {
+      "ch": 12,
+      "title": "The Quietest Cut",
+      "words": 5227
+    }
+  ]
+}
